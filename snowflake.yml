@@ -1,0 +1,17 @@
+# Snowflake CLI project definition (Streamlit in Snowflake)
+# デプロイ前に <YOUR_WAREHOUSE> を自身のウェアハウス名に置き換えること。
+# docs: https://docs.snowflake.com/en/developer-guide/snowflake-cli/index
+definition_version: 2
+
+entities:
+  auto_cortex_agent_creator:
+    type: streamlit
+    identifier:
+      name: AUTO_CORTEX_AGENT_CREATOR
+    main_file: streamlit_app.py
+    query_warehouse: <YOUR_WAREHOUSE>
+    stage: streamlit
+    artifacts:
+      - streamlit_app.py
+      - requirements.txt
+      - .streamlit/config.toml
