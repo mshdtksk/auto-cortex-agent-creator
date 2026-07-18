@@ -127,4 +127,4 @@ auto-cortex-agent-creator/
 
 ## ライセンス（License）
 
-本リポジトリは MIT License の下で公開する．詳細は [LICENSE](./LICENSE) を参照．`LICENSE` 内の `<YEAR>` と `<COPYRIGHT HOLDER>` は自身の情報に置き換えること．
+本リポジトリは MIT License の下で公開する．詳細は [LICENSE](./LICENSE) を参照．
